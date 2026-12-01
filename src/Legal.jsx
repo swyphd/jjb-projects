@@ -9,11 +9,11 @@ import React from "react";
 
 // Facts only the owner can supply. Edit here; both pages read from this.
 const FACTS = {
-  operator: "Varda Group, doing business as Permadeath Media", // legal name as it should appear
+  operator: "Varda Group LLC, doing business as Permadeath Media", // legal name as it should appear
   short: "Varda Group",             // used in the footer and page titles
   contact: "press@permadeathmedia.com",   // where privacy and deletion requests go
   state: "Utah",                 // governing law
-  effective: "[DATE]",              // effective date shown at the top
+  effective: "December 1, 2026",              // effective date shown at the top
 };
 
 const APP = "Team of Rivals";
