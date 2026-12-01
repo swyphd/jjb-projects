@@ -9,9 +9,10 @@ import React from "react";
 
 // Facts only the owner can supply. Edit here; both pages read from this.
 const FACTS = {
-  operator: "Varda Group",          // legal entity name as it should appear
-  contact: "hello@vardagroup.co",   // where privacy and deletion requests go
-  state: "[STATE]",                 // governing law
+  operator: "Varda Group, doing business as Permadeath Media", // legal name as it should appear
+  short: "Varda Group",             // used in the footer and page titles
+  contact: "press@permadeathmedia.com",   // where privacy and deletion requests go
+  state: "Utah",                 // governing law
   effective: "[DATE]",              // effective date shown at the top
 };
 
@@ -310,7 +311,7 @@ function Terms() {
 
 export default function Legal({ page }) {
   React.useEffect(() => {
-    document.title = `${APP} ${page === "terms" ? "Terms of Service" : "Privacy Policy"} · ${FACTS.operator}`;
+    document.title = `${APP} ${page === "terms" ? "Terms of Service" : "Privacy Policy"} · ${FACTS.short}`;
   }, [page]);
   return (
     <div className="legal">
@@ -329,7 +330,7 @@ export default function Legal({ page }) {
       <main className="wrap doc">{page === "terms" ? <Terms /> : <Privacy />}</main>
       <footer className="foot">
         <div className="wrap">
-          © {new Date().getFullYear()} {FACTS.operator} · <a href={APP_URL}>{APP}</a>
+          © {new Date().getFullYear()} {FACTS.short} · <a href={APP_URL}>{APP}</a>
         </div>
       </footer>
     </div>
