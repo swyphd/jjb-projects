@@ -13,7 +13,7 @@ const FACTS = {
   short: "Varda Group",             // used in the footer and page titles
   contact: "press@permadeathmedia.com",   // where privacy and deletion requests go
   state: "Utah",                 // governing law
-  effective: "December 1, 2026",              // effective date shown at the top
+  effective: "December 2, 2026",              // effective date shown at the top
 };
 
 const APP = "Team of Rivals";
@@ -44,8 +44,8 @@ function Privacy() {
           Gmail, contacts, Drive, calendar, or any other Google data.
         </li>
         <li>
-          <b>What you give the app.</b> The article text you paste, the article link you enter, and any
-          reaction you choose to write.
+          <b>What you give the app.</b> The article text you paste, the article link you enter, or the idea
+          you type in. The app does not ask for your personal views or reactions.
         </li>
         <li>
           <b>The maps the app makes for you,</b> along with technical details about each one: when it was
@@ -78,8 +78,22 @@ function Privacy() {
       <p>
         Your maps are private. Other people using the app cannot see them. The app's administrator (the
         person who runs {APP} for {operator}) can see all maps in order to support users, check quality, and
-        prevent abuse. If we ever add a way to publish a map, nothing will be published unless you choose to
-        publish it.
+        prevent abuse.
+      </p>
+
+      <h2>Published maps</h2>
+      <p>
+        The administrator can publish maps they made themselves. A published map is public: anyone with its
+        link can open it without signing in, and its link preview can appear in messages and on social sites
+        where it is shared. Published pages are marked so search engines are asked not to list them, but we
+        can't guarantee that a public page will never be copied or indexed.
+      </p>
+      <p>
+        A published page shows only the map itself (the claim, the perspectives, the sources it cites and
+        how it was made) and a dated log of corrections. It never shows the article text that was pasted,
+        the email of the person who made it, or what it cost to make. Maps made by people who were invited
+        to use {APP} are never published. A published map can be taken down at any time; if you believe one
+        is wrong or should come down, email <Mail />.
       </p>
 
       <h2>Services that process your information</h2>
@@ -93,8 +107,10 @@ function Privacy() {
           invite list, and your saved maps.
         </li>
         <li>
-          <b>Anthropic</b> provides the Claude AI model that builds each map. The article text, link, and
-          reaction you submit are sent to Anthropic's API to be analyzed. To research the debate, the model
+          <b>Anthropic</b> provides the Claude AI model that builds each map. The article text, link, or
+          idea you submit is sent to Anthropic's API to be analyzed. Before a map is published, the app also
+          opens the pages it cites and sends their text to Anthropic's API to check that each source says
+          what the map says it does. To research the debate, the model
           runs web searches and may open the article link and other public web pages. Under Anthropic's
           commercial terms, data sent through its API is not used to train its models by default, and
           Anthropic keeps it only for a limited period under its own policies.
@@ -222,7 +238,7 @@ function Terms() {
 
       <h2>Your content</h2>
       <p>
-        You keep whatever rights you have in what you submit (article text, links, and reactions). You give us
+        You keep whatever rights you have in what you submit (article text, links, and ideas). You give us
         permission to store it, process it, and send it to our service providers (as described in the Privacy
         Policy) in order to build and show your maps. Only submit content you have the right to use. Pasting
         an article for your own private analysis is the intended use. Do not submit other people's private or
